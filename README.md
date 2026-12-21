@@ -7,7 +7,7 @@ Finds construction workers without a **helmet** or **high-visibility vest** in l
   <br><sub>The dashboard during a live run: each worker's box and track ID, the two danger zones, blurred heads, and alerts counting up. Recorded on battery power while screen-capturing, so the FPS shown is below the benchmark figure.</sub>
 </p>
 
-> **Computer Vision CCP (AIC-304)**, BS Artificial Intelligence, 7th semester, Bahria University
+> **Computer Vision CCP (AIC-304)**, BS Artificial Intelligence, 7th semester, Bahria University<br>
 > **Team:** Habiba Fatima, Mohid Ammar · December 2026
 
 ## Highlights
