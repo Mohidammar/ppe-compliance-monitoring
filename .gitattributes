@@ -1,0 +1,7 @@
+*.pt binary
+*.bin binary
+*.pdf binary
+*.gif binary
+*.ipynb text eol=lf
+*.bat text eol=crlf
+*.sh text eol=lf

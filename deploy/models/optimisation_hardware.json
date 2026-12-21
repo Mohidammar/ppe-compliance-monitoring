@@ -1,0 +1,8 @@
+{
+  "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "machine": "AMD64",
+  "python": "3.9.11",
+  "split": "test",
+  "speed_images": 200,
+  "seed": 42
+}

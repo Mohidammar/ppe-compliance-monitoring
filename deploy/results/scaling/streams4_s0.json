@@ -1,0 +1,26 @@
+{
+  "run_id": "20261217_231115",
+  "source": "footage/1080p/pexels_5434223.mp4",
+  "model": "deploy/models/ov_int8_480/best_int8_openvino_model",
+  "imgsz": 480,
+  "resolution": "1920x1080",
+  "source_fps": 23.976,
+  "frames_timed": 140,
+  "frames_total": 150,
+  "frames_dropped": 0,
+  "fps_end_to_end": 7.25,
+  "stage_ms": {
+    "decode": 19.6,
+    "detect": 136.01,
+    "track": 1.53,
+    "logic": 0.2,
+    "output": 0.0
+  },
+  "peak_mem_MB": 507.7,
+  "mem_start_MB": 206.7,
+  "cpu_percent_of_machine": 12.4,
+  "cpu_logical_cores": 8,
+  "low_light_enhanced_frames": 0,
+  "alerts": 0,
+  "footage_s": 6.26
+}

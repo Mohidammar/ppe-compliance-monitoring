@@ -1,0 +1,6 @@
+variant,imgsz,size_MB,mAP50,mAP50_95,R_person,R_helmet,R_no_helmet,R_vest,R_no_vest,ms_mean,ms_p95,fps,speedup_x,d_mAP50_pts,d_R_no_helmet_pts,meets_5pt_rule,path
+pt_fp32_640,640,20.299,0.719,0.434,0.67,0.756,0.444,0.789,0.54,565.104,901.682,1.77,1.0,0.0,0.0,True,weights\yolo26s_best.pt
+onnx_fp32_640,640,38.162,0.72,0.436,0.695,0.787,0.477,0.807,0.573,635.603,1109.83,1.573,0.8891,0.1,3.3,True,deploy\models\onnx_fp32_640\best.onnx
+ov_fp32_640,640,38.3349,0.7204,0.4364,0.6949,0.7875,0.4774,0.8068,0.5731,313.8754,637.1206,3.186,1.8004,0.1434,3.3382,True,deploy\models\ov_fp32_640\best_openvino_model
+ov_int8_640,640,10.4774,0.7083,0.4254,0.6709,0.7609,0.4507,0.7728,0.5522,194.1971,355.8313,5.1494,2.91,-1.0683,0.669,True,deploy\models\ov_int8_640\best_int8_openvino_model
+ov_int8_480,480,10.4332,0.689,0.4142,0.6512,0.7267,0.4473,0.7702,0.5441,74.3686,155.2321,13.4465,7.5987,-2.9954,0.3257,True,deploy\models\ov_int8_480\best_int8_openvino_model

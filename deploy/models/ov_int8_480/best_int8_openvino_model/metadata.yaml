@@ -1,0 +1,29 @@
+description: Ultralytics YOLO26s model trained on /content/merged_ppe/data.yaml
+author: Ultralytics
+date: "2026-12-17T22:48:45.281284+05:00"
+version: "8.4.244"
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+head: Detect
+batch: 1
+imgsz:
+- 480
+- 480
+names:
+  0: person
+  1: helmet
+  2: no_helmet
+  3: vest
+  4: no_vest
+args:
+  data: merged_ppe/data.yaml
+  batch: 1
+  fraction: 0.5
+  quantize: 8
+  nms: null
+  embed: null
+  dynamic: false
+channels: 3
+end2end: false

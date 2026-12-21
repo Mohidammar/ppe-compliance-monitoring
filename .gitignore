@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# data and footage are downloaded, not committed
+merged_ppe/
+datasets/
+*.zip
+footage/*.mp4
+footage/1080p/
+# runtime output: alert stores, logs, rendered videos, stress sets
+store/
+store_live/
+deploy/store*/
+deploy/runs/
+runs/
+deploy/results/*.mp4
+deploy/results/stress/*/
+*_log.txt
+*.log
+.claude/

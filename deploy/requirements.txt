@@ -1,0 +1,16 @@
+# Pinned versions used for every D2 measurement (Python 3.9.11, Windows 11, Intel i7-1165G7, CPU only).
+# Install CPU PyTorch first:
+#   pip install torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cpu
+ultralytics==8.4.244
+openvino==2025.3.0
+nncf==2.18.0
+onnx==1.19.1
+onnxruntime==1.19.2
+opencv-python==5.1.0.95
+numpy==2.0.2
+pandas==2.3.3
+pyyaml
+psutil==7.2.2
+streamlit==1.50.0
+lap==0.5.14
+motmetrics==1.4.0

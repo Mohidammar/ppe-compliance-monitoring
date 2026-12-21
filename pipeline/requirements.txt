@@ -1,0 +1,7 @@
+# Pin exact versions before submitting: run `pip freeze > requirements.lock.txt`
+# in the environment you used and commit that file too.
+ultralytics>=8.4
+opencv-python>=4.8
+numpy
+motmetrics>=1.4
+lap>=0.5
